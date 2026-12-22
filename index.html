@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamalayan · Imersão Individual</title>
+<meta name="description" content="Um dia inteiro, presencial e individual, para resolver um problema específico em todas as suas dimensões. Com Lourenço, analista corporal.">
+<meta property="og:title" content="Kamalayan · Imersão Individual">
+<meta property="og:description" content="Um dia inteiro, presencial e individual, para resolver um problema em todas as suas dimensões.">
+<style>
+@font-face{font-family:Cormorant;src:url(cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Cormorant;src:url(cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Cormorant;src:url(cormorant-garamond-latin-400-italic.woff2) format("woff2");font-weight:400 500;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#0E0F12;--bg2:#17191D;--azul:#13233D;--linha:#2A2D33;--txt:#EDE8DF;--sub:#BDB8AF;--mut:#A9A6A0;--ouro:#C9A45C;--ouro2:#E2C489}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--ouro)}a:hover{color:var(--ouro2)}
+.w{max-width:1120px;margin:0 auto}
+.serif{font-family:Cormorant,Georgia,serif;font-weight:500}
+.tag{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro)}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;margin:0}
+h2{font-size:clamp(34px,4vw,50px);line-height:1.1}
+section{padding:104px 24px}
+.sub{color:var(--sub)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;background:var(--ouro);color:var(--bg);border-radius:2px;text-decoration:none;font-weight:600;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--ouro2);color:var(--bg)}
+.btn-o{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid var(--ouro);border-radius:2px;text-decoration:none;font-size:15px;font-weight:500}
+header{padding:24px;border-bottom:1px solid var(--linha);position:sticky;top:0;background:rgba(14,15,18,.92);backdrop-filter:blur(8px);z-index:5}
+header .w{display:flex;gap:16px;justify-content:space-between;align-items:center}
+.logo{font-family:Cormorant,serif;font-size:23px;letter-spacing:.04em}
+.hero{padding:112px 24px 120px}
+.hero .w{display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+.hero h1{font-size:clamp(42px,6vw,74px);line-height:1.04;margin:0 0 28px}
+.hero h1 em{color:var(--ouro);font-style:italic}
+.card{flex:1 1 300px;border:1px solid var(--linha);padding:36px;background:var(--azul)}
+.card .n{font-family:Cormorant,serif;font-size:30px;line-height:1.1}
+.card .d{font-size:15px;color:var(--sub)}
+.grid1>div:last-child:nth-child(3n+1){grid-column:1/-1}.grid1{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:var(--linha);border:1px solid var(--linha)}
+.grid1>div{background:var(--bg2);padding:32px}
+.grid1 .t{font-family:Cormorant,serif;font-size:28px;margin-bottom:8px}
+.grid1 .d{font-size:16px;color:var(--sub)}
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+.tres>div{border-top:1px solid var(--ouro);padding-top:24px}
+.tres .r{font-family:Cormorant,serif;font-size:20px;color:var(--ouro);margin-bottom:4px}
+.tres h3{font-size:30px;margin:0 0 10px}
+.tres p{margin:0;font-size:16px;color:var(--sub)}
+.dia{list-style:none;margin:0;padding:0}
+.dia li{display:flex;gap:24px;padding:20px 0;border-bottom:1px solid #2C3D5A}
+.dia li:last-child{border:0}
+.dia .h{flex:0 0 112px;font-size:15px;color:var(--ouro);font-weight:500}
+.dia .b{font-weight:600}.dia .x{font-size:15px;color:#C9CDD6}
+.etapas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--linha);border:1px solid var(--linha)}
+.etapas>div{background:var(--bg);padding:32px}
+.etapas ul{margin:12px 0 0;padding-left:18px;color:var(--sub);font-size:16px}
+.etapas li{margin-bottom:6px}
+.tabela{width:100%;border-collapse:collapse;font-size:16px}
+.tabela th,.tabela td{text-align:left;padding:16px 12px;border-bottom:1px solid var(--linha);vertical-align:top}
+.tabela th{font-weight:600;color:var(--ouro);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.tabela td:first-child{color:var(--sub)}
+.bio .w{display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+.bio img{flex:1 1 300px;max-width:420px;width:100%;height:auto;aspect-ratio:700/805;object-fit:cover;object-position:center 20%;display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:24px;margin-top:32px}
+.stats .big{font-family:Cormorant,serif;font-size:38px;color:var(--ouro);line-height:1}
+.stats .med{font-family:Cormorant,serif;font-size:25px;line-height:1.2}
+.stats .d{font-size:15px;color:var(--sub)}
+details{border-bottom:1px solid var(--linha);padding:20px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--ouro);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--sub);font-size:16px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding:40px;border:1px solid var(--linha);background:#13161B}
+label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:500}
+.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;min-height:48px;padding:0 14px;background:var(--bg);color:var(--txt);border:1px solid #3A3E46;border-radius:2px;width:100%}
+textarea{padding:12px 14px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ouro);outline-offset:1px}
+.erro{border-color:#C0584A}
+.aviso{font-size:14px;color:var(--mut);margin:0}
+#msg{display:none;color:#E3A79D;font-size:14px;margin:0}
+footer{padding:40px 24px;border-top:1px solid var(--linha)}
+footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px;color:var(--mut)}
+@media(max-width:600px){.hm{display:none}header .btn-o{white-space:nowrap}section{padding:80px 20px}.hero{padding:72px 20px 88px}form{padding:24px}.dia li{flex-direction:column;gap:4px}.dia .h{flex:none}header .btn-o{padding:0 14px;font-size:14px}.logo{font-size:20px}}
+</style>
+</head>
+<body>
+
+<header><div class="w">
+  <div class="logo">Lourenço<span class="hm"> <span style="color:var(--ouro)">·</span> Analista Corporal</span></div>
+  <a class="btn-o" href="#aplicacao">Quero me aplicar</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div style="flex:999 1 520px;min-width:0">
+    <p class="tag">Kamalayan · Imersão Individual</p>
+    <h1>Um dia todo imerso em uma <em>transformação definitiva.</em></h1>
+    <p class="sub" style="margin:0 0 40px;max-width:600px;font-size:19px">Vamos à origem do problema. Não mascaramos nada: dessensibilizamos, para que o que aconteceu ontem não interfira nos dias de hoje.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+      <a class="btn" href="#aplicacao">Quero me aplicar</a>
+      <span style="font-size:15px;color:var(--mut)">Vagas limitadas por mês · por aplicação</span>
+    </div>
+  </div>
+  <div class="card">
+    <p class="tag" style="font-size:12px;margin-bottom:20px">O formato</p>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div><div class="n">1 dia</div><div class="d">das 8h às 18h, com pausas</div></div>
+      <div><div class="n">Individual</div><div class="d">só você e o analista</div></div>
+      <div><div class="n">Presencial</div><div class="d">na minha cidade ou na sua</div></div>
+      <div><div class="n">1 problema</div><div class="d">tratado em todas as dimensões</div></div>
+    </div>
+  </div>
+</div></section>
+
+<section style="background:var(--bg2)"><div class="w">
+  <p class="tag">Para quem é</p>
+  <h2 style="margin:0 0 48px;max-width:760px">Para pessoas que decidiram resolver algo de maneira definitiva.</h2>
+  <div class="grid1">
+    <div><div class="t">Crises</div><div class="d">Algo saiu do lugar e você não consegue mais seguir como antes.</div></div>
+    <div><div class="t">Traumas</div><div class="d">Uma experiência do passado que ainda pesa nas suas reações de hoje.</div></div>
+    <div><div class="t">Bloqueios</div><div class="d">Você sabe o que precisa fazer e algo dentro de você não deixa.</div></div>
+    <div><div class="t">Travamento</div><div class="d">Você tenta sair do lugar e acaba sempre no mesmo ponto.</div></div>
+    <div><div class="t">Desgaste e cansaço</div><div class="d">Você entrega, sustenta, resolve, e está se esvaziando no caminho.</div></div>
+    <div><div class="t">Transição de carreira</div><div class="d">Uma mudança que você sabe que precisa fazer e ainda não fez.</div></div>
+    <div><div class="t">Dificuldades relacionais</div><div class="d">O mesmo padrão volta, com outras pessoas.</div></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <p class="tag">O método</p>
+  <h2 style="margin:0 0 20px;max-width:800px">Todo problema tem três dimensões. Trabalhamos as três no mesmo dia.</h2>
+  <p class="sub" style="margin:0 0 56px;max-width:680px">A imersão é montada em volta do problema que você traz. A efetividade vem de não deixar nenhuma dimensão de fora.</p>
+  <div class="tres">
+    <div><div class="r">I</div><h3>O presente</h3><p>A forma como o problema aparece hoje e o resultado que ele está travando.</p></div>
+    <div><div class="r">II</div><h3>A origem</h3><p>O ponto do passado onde ele começou. Quanto mais intenso o problema, mais camadas de memória ele tem.</p></div>
+    <div><div class="r">III</div><h3>A utilidade</h3><p>O acordo inconsciente, nas suas relações, que mantém o problema ativo mesmo quando você quer se livrar dele.</p></div>
+  </div>
+</div></section>
+
+<section style="background:var(--azul)"><div class="w" style="display:flex;flex-wrap:wrap;gap:64px">
+  <div style="flex:1 1 300px;min-width:0">
+    <p class="tag">O dia</p>
+    <h2 style="margin:0 0 20px">Das 8h às 18h, direto ao ponto.</h2>
+    <p style="margin:0;color:#C9CDD6">De manhã vamos à origem. À tarde reprogramamos e consolidamos.</p>
+  </div>
+  <ol class="dia" style="flex:999 1 560px;min-width:0">
+    <li><span class="h">08h – 09h</span><div><div class="b">Abertura</div><div class="x">Café da manhã e acolhimento.</div></div></li>
+    <li><span class="h">09h – 10h</span><div><div class="b">Definindo a rota</div><div class="x">Mapeamento do problema e do que você quer resolver.</div></div></li>
+    <li><span class="h">10h – 11h30</span><div><div class="b">Hipnose de regressão</div><div class="x">Ida à origem para neutralizar a força do problema no presente.</div></div></li>
+    <li><span class="h">11h30 – 13h</span><div><div class="b">Almoço</div><div class="x">Pausa para integrar a manhã.</div></div></li>
+    <li><span class="h">13h – 15h</span><div><div class="b">Modelo de mundo e relações</div><div class="x">O impacto do problema na sua vida, seus padrões e acordos inconscientes.</div></div></li>
+    <li><span class="h">15h20 – 17h</span><div><div class="b">Hipnose de reprogramação</div><div class="x">Dessensibilização e reprogramação a partir do que surgiu de manhã.</div></div></li>
+    <li><span class="h">17h – 18h</span><div><div class="b">Plano de ação</div><div class="x">Ações práticas e simbólicas para consolidar a nova versão, entregues por escrito.</div></div></li>
+  </ol>
+</div></section>
+
+
+<section style="background:var(--bg2)"><div class="w">
+  <p class="tag">Antes, durante e depois</p>
+  <h2 style="margin:0 0 48px;max-width:760px">Você chega preparado e sai com o caminho por escrito.</h2>
+  <div class="etapas">
+    <div><div class="serif" style="font-size:28px">Antes</div><ul><li>Contrato e termo de consentimento assinados.</li><li>Vídeos gravados para você se preparar para o dia.</li><li>Alinhamentos pontuais por mensagem.</li></ul></div>
+    <div><div class="serif" style="font-size:28px">No dia</div><ul><li>Das 8h às 18h, só você e eu.</li><li>Duas hipnoses: regressão e reprogramação.</li><li>O trabalho nas relações e nos acordos inconscientes.</li></ul></div>
+    <div><div class="serif" style="font-size:28px">Você leva</div><ul><li>O plano de ação e consolidação, por escrito.</li><li>Quando fizer sentido, o mapa dos seus traços de caráter, como bônus.</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:56px">
+  <div><p class="tag">Por que um dia</p><h2 style="margin:0 0 20px;font-size:40px">Velocidade, intensidade, efetividade.</h2><p class="sub" style="margin:0;font-size:16px">Num processo semanal é possível se distrair e mascarar, ainda mais quando o problema dói. Num dia inteiro não há para onde fugir: vamos direto ao ponto e você não escapa da resolução.</p></div>
+  <div><p class="tag">O que não prometo</p><h2 style="margin:0 0 20px;font-size:40px">Nem mágica, nem só conforto.</h2><p class="sub" style="margin:0;font-size:16px">O dia pode ser leve ou muito desconfortável. O que existe é um trabalho sério sobre o problema inteiro, e não sobre o sintoma.</p></div>
+  <div><p class="tag">Para quem não é</p><h2 style="margin:0 0 20px;font-size:40px">Não é para quem vem testar.</h2><p class="sub" style="margin:0;font-size:16px">Se você quer só ver se funciona, ou se o investimento vai pesar no seu mês, este não é o momento. A imersão pede decisão.</p></div>
+</div></section>
+
+<section style="background:var(--azul)"><div class="w">
+  <p class="tag">Onde acontece</p>
+  <h2 style="margin:0 0 20px;max-width:760px">Na sua cidade ou na minha.</h2>
+  <p style="margin:0;max-width:640px;color:#C9CDD6">Alinhamos expectativas e possibilidades, e tomamos juntos a melhor decisão.</p>
+</div></section>
+
+<section class="bio" style="background:var(--bg2)"><div class="w">
+  <img src="lourenco.jpg" alt="Lourenço, analista corporal" width="700" height="805">
+  <div style="flex:999 1 480px;min-width:0">
+    <p class="tag">Quem conduz</p>
+    <h2 style="margin:0 0 24px">Lourenço, analista corporal.</h2>
+    <p class="sub" style="margin:0">Trabalho com maturidade emocional e com a reconfiguração de contratos inconscientes, unindo análise de caráter (Reich e Lowen), Teoria da Permissão e hipnose clínica.</p>
+    <div class="stats">
+      <div><div class="big">+1.000</div><div class="d">atendimentos terapêuticos</div></div>
+      <div><div class="med">Hipnose Clínica</div><div class="d">formação pelo IMTA</div></div>
+      <div><div class="med">Formador</div><div class="d">contribuiu para a formação de centenas de analistas corporais</div></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="w" style="max-width:820px">
+  <p class="tag">Perguntas</p>
+  <h2 style="margin:0 0 32px">Antes de se aplicar.</h2>
+  <details><summary>Qual é o investimento?</summary><p>O investimento é apresentado na conversa pelo WhatsApp, depois que eu leio a sua aplicação. Pode ser à vista, com sinal e restante, ou parcelado no cartão.</p></details>
+  <details><summary>Preciso já ser seu cliente?</summary><p>Não é preciso ter feito sessões antes. A aplicação e uma conversa rápida servem para ver se a imersão faz sentido para o seu momento.</p></details>
+  <details><summary>Qualquer pessoa pode passar por hipnose?</summary><p>Antes do dia você assina um termo de consentimento em que declara se tem alguma condição que desaconselhe a hipnose. Se tiver dúvida, fale comigo na conversa pelo WhatsApp.</p></details>
+  <details><summary>Tem sessão de retorno depois?</summary><p>O retorno não está incluído. Se fizer sentido para você, apresento formas de continuidade depois da imersão.</p></details>
+  <details><summary>Posso fazer mais de uma imersão?</summary><p>Sim. Cada imersão trabalha um problema específico.</p></details>
+</div></section>
+
+<section id="aplicacao" style="background:var(--bg2)"><div class="w" style="max-width:780px">
+  <p class="tag" style="text-align:center">Aplicação</p>
+  <h2 style="margin:0 0 16px;text-align:center;font-size:clamp(36px,4.5vw,56px)">A imersão é feita por aplicação.</h2>
+  <p class="sub" style="margin:0 0 48px;text-align:center">Eu leio cada aplicação pessoalmente. Se fizer sentido para nós dois, falo com você pelo WhatsApp para apresentar o investimento e marcar a data.</p>
+  <form id="f" novalidate>
+    <label>Nome completo<input name="nome" required autocomplete="name"></label>
+    <label>WhatsApp com DDD<input name="whats" type="tel" required inputmode="tel" autocomplete="tel" placeholder="(16) 99999-9999"></label>
+    <label>Cidade e estado<input name="cidade" required></label>
+    <label>Profissão ou negócio<input name="prof" required></label>
+    <label>Faturamento ou renda mensal<select name="renda" required><option value="">Selecione</option><option>Até R$ 10 mil</option><option>De R$ 10 mil a R$ 20 mil</option><option>De R$ 20 mil a R$ 50 mil</option><option>Acima de R$ 50 mil</option></select></label>
+    <label>Momento que você vive<select name="momento" required><option value="">Selecione</option><option>Crise</option><option>Travamento nas relações</option><option>Desgaste</option><option>Transição de carreira</option><option>Outro</option></select></label>
+    <label class="full">Qual problema você quer resolver na imersão?<textarea name="problema" rows="4" required></textarea></label>
+    <label class="full">Por que resolver isso agora?<textarea name="agora" rows="3" required></textarea></label>
+    <label class="full">Se a aplicação for aprovada, você está pronto para investir nos próximos 30 dias?<select name="pronto" required><option value="">Selecione</option><option>Sim, estou pronto</option><option>Preciso me organizar</option><option>Ainda estou só pesquisando</option></select></label>
+    <p id="msg" class="full">Preencha todos os campos para enviar.</p>
+    <button class="btn full" type="submit">Enviar aplicação pelo WhatsApp</button>
+    <p class="aviso full">Ao tocar no botão, o WhatsApp abre com a sua aplicação já escrita. É só enviar.</p>
+  </form>
+</div></section>
+
+<footer><div class="w">
+  <span>Kamalayan · Imersão Individual</span>
+  <a href="https://instagram.com/lourenco.analista.corporal">@lourenco.analista.corporal</a>
+</div></footer>
+
+<script>
+// Número que recebe as aplicações (com 55 e DDD, só números)
+const WHATSAPP = "5516981833787";
+const f = document.getElementById('f'), msg = document.getElementById('msg');
+const rot = {nome:'Nome',whats:'WhatsApp',cidade:'Cidade',prof:'Profissão ou negócio',renda:'Faturamento ou renda mensal',momento:'Momento',problema:'Problema que quer resolver',agora:'Por que agora',pronto:'Pronto para investir em 30 dias'};
+f.addEventListener('submit', e => {
+  e.preventDefault();
+  let ok = true;
+  f.querySelectorAll('[required]').forEach(el => {
+    let v = el.value.trim();
+    let bad = !v || (el.name === 'whats' && v.replace(/\D/g,'').length < 10) || (el.name === 'nome' && v.length < 2);
+    el.classList.toggle('erro', bad); if (bad) ok = false;
+  });
+  msg.style.display = ok ? 'none' : 'block';
+  if (!ok) { f.querySelector('.erro').focus(); return; }
+  const d = new FormData(f);
+  let t = 'Olá, Lourenço! Quero me aplicar para a Imersão Individual.\n';
+  for (const [k, v] of d) t += '\n*' + rot[k] + ':* ' + v.trim();
+  window.location.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
+});
+f.addEventListener('input', e => e.target.classList.remove('erro'));
+</script>
+</body>
+</html>
