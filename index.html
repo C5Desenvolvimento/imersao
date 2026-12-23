@@ -215,8 +215,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;fon
     <label>Profissão ou negócio<input name="prof" required></label>
     <label>Faturamento ou renda mensal<select name="renda" required><option value="">Selecione</option><option>Até R$ 10 mil</option><option>De R$ 10 mil a R$ 20 mil</option><option>De R$ 20 mil a R$ 50 mil</option><option>Acima de R$ 50 mil</option></select></label>
     <label>Momento que você vive<select name="momento" required><option value="">Selecione</option><option>Crise</option><option>Travamento nas relações</option><option>Desgaste</option><option>Transição de carreira</option><option>Outro</option></select></label>
-    <label class="full">Qual problema você quer resolver na imersão?<textarea name="problema" rows="4" required></textarea></label>
-    <label class="full">Por que resolver isso agora?<textarea name="agora" rows="3" required></textarea></label>
+    <label class="full">Tem algo que você acredita que eu preciso saber antes de conversarmos sobre o seu interesse? <span style="font-weight:400;color:var(--mut)">(opcional)</span><textarea name="saber" rows="4"></textarea></label>
     <label class="full">Se a aplicação for aprovada, você está pronto para investir nos próximos 30 dias?<select name="pronto" required><option value="">Selecione</option><option>Sim, estou pronto</option><option>Preciso me organizar</option><option>Ainda estou só pesquisando</option></select></label>
     <p id="msg" class="full">Preencha todos os campos para enviar.</p>
     <button class="btn full" type="submit">Enviar aplicação pelo WhatsApp</button>
@@ -233,7 +232,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;fon
 // Número que recebe as aplicações (com 55 e DDD, só números)
 const WHATSAPP = "5516981833787";
 const f = document.getElementById('f'), msg = document.getElementById('msg');
-const rot = {nome:'Nome',whats:'WhatsApp',cidade:'Cidade',prof:'Profissão ou negócio',renda:'Faturamento ou renda mensal',momento:'Momento',problema:'Problema que quer resolver',agora:'Por que agora',pronto:'Pronto para investir em 30 dias'};
+const rot = {nome:'Nome',whats:'WhatsApp',cidade:'Cidade',prof:'Profissão ou negócio',renda:'Faturamento ou renda mensal',momento:'Momento',saber:'O que preciso saber',pronto:'Pronto para investir em 30 dias'};
 f.addEventListener('submit', e => {
   e.preventDefault();
   let ok = true;
@@ -246,7 +245,7 @@ f.addEventListener('submit', e => {
   if (!ok) { f.querySelector('.erro').focus(); return; }
   const d = new FormData(f);
   let t = 'Olá, Lourenço! Quero me aplicar para a Imersão Individual.\n';
-  for (const [k, v] of d) t += '\n*' + rot[k] + ':* ' + v.trim();
+  for (const [k, v] of d) if (v.trim()) t += '\n*' + rot[k] + ':* ' + v.trim();
   window.location.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
 });
 f.addEventListener('input', e => e.target.classList.remove('erro'));
